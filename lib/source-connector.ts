@@ -171,7 +171,7 @@ function extractActiveRental(item: ZillowItem, searchContext: "rental" | "unknow
     return { active: true, rent };
   }
 
-  return historyRental(item);
+  return { active: false };
 }
 
 function itemAddress(item: ZillowItem): { raw: string; borough?: string; zip?: string; unit?: string } | null {
